@@ -70,8 +70,22 @@ Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode
 | **Interagir hoje** | Estúdio › **Interagir hoje**: até 20 perfis do seu público, com o post de agora e um comentário pronto. Você abre, comenta pelo app e marca "Feito". A equipe não comenta por você (a Meta proíbe automação nisso). |
 | **Seguidores por post** | As métricas passam a guardar quantos seguidores cada post trouxe (quando a Meta dá o número). O relatório do dia mostra o post que mais trouxe, e a estratégia de sábado lista os assuntos que funcionam para multiplicar. |
 
-Próximas fases: **2** (fábrica de Reels: roteiro aprovado vira vídeo com tela, narração grátis e texto animado) e
-**3** (os 3 posts fixados novos, o destaque SOBRE e o carrossel com isca em PDF com "comenta PROSPECT").
+Próxima fase: **3** (os 3 posts fixados novos, o destaque SOBRE e o carrossel com isca em PDF com "comenta PROSPECT").
+
+## 5c. Fábrica de Reels (fase 2, desde 28/11/2026)
+
+O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de graça, na mesma rodada que faz as artes.
+
+1. **Cada cena do roteiro vira uma tela** de 1080x1920: o print do sistema quando a cena pede "tela: …", a frase
+   grande quando pede "texto: …", a foto de pessoa quando pede "pessoa: …". A primeira tela mostra o gancho escrito.
+2. **Narração grátis** (voz Antonio, do Microsoft Edge), com "Nexo Próspect" e "I.A." falados do jeito certo.
+3. **Legenda palavra a palavra**, de 3 em 3, com números, NEXO e IA em dourado. Áudio no volume que o Instagram pede.
+4. O vídeo e a capa vão para a peça, que aparece em **Aprovar** com o vídeo para assistir. Nada é publicado sozinho.
+5. **Você escolhe:** aprova e ele sai no horário pela API (sem música), ou baixa o vídeo e posta pelo app do
+   Instagram para pôr uma música em alta (o que costuma dar mais alcance).
+
+Só entram os Reels do @nexo.rm e do Prospect. Se a montagem falhar, as artes e o resto da rodada seguem, e ela tenta
+de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
 
 ## 6. O que ainda depende de você
 
