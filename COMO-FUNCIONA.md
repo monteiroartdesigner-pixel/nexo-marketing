@@ -87,14 +87,18 @@ O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de gr
 Só entram os Reels do @nexo.rm e do Prospect. Se a montagem falhar, as artes e o resto da rodada seguem, e ela tenta
 de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
 
+## 5e. Pouco texto (28/11/2026)
+
+Você pediu: ninguém lê muita escrita. Agora toda peça segue: carrossel de 3 a 5 slides, legenda de até 3 frases, story de até 10 palavras, Reel de até 30 segundos e material para baixar com 1 página. Vale para o cérebro e para o Estúdio.
+
 ## 5d. Perfil e iscas (fase 3, desde 28/11/2026)
 
 | Parte | Como está |
 |---|---|
 | **3 posts para fixar** | Pedidos à equipe: "Quem sou e o que estou construindo" (carrossel), "O que a NEXO faz" (carrossel) e "A demonstração" (Reel do NEXO Prospect com a tela real, que a fábrica monta). A pauta começa com **FIXAR**. Chegam em Aprovar. Depois de publicados, eu fixo os 3 no topo pelo celular espelhado, no lugar dos fixados de hoje. |
 | **Destaque SOBRE** | As telas pedidas chegam em Aprovar e saem juntas às 23:00. Logo depois eu monto o destaque SOBRE pelo celular e deixo ele em primeiro. Em 24 horas elas saem dos Stories e ficam só no destaque. |
-| **Guia em PDF (a isca)** | "7 tarefas da sua empresa que já dá para tirar da mão", 4 páginas, só com fatos aprovados. Fica num link público. A fonte é `materiais/guia-7-tarefas.html` no repositório do agente. |
-| **Carrossel isca** | Pedido à equipe para sábado às 12:00: uma tela por tarefa, e a última diz "Comenta PROSPECT que eu te mando o guia completo em PDF no direct". |
+| **Guia em PDF (a isca)** | "7 tarefas que já dá para tirar da mão", **1 página**, uma linha por tarefa, só com fatos aprovados. Fica num link público. A fonte é `materiais/guia-7-tarefas.html` no repositório do agente. |
+| **Carrossel isca** | Pedido à equipe para sábado às 12:00: **3 slides** (capa, as 7 numa lista e "Comenta PROSPECT que eu te mando o guia"). |
 | **Campanha "comenta PROSPECT"** | **Ligada em 28/11/2026**, com o seu OK. Quem comenta PROSPECT recebe no direct o guia e o link do NEXO Prospect. |
 
 **Vitrine dos serviços (28/11/2026):** além do Prospect, o @nexo.rm passa a mostrar o que você faz sob medida: sites e lojas (inclusive o site cinematográfico, com abertura em vídeo que acompanha a rolagem), sistemas de orçamento e vendas, painéis, apps, automação e IA. Tudo sai do seu portfólio (nexoprospect.com/portfolio), que virou o bloco `nexo_servicos` dos fatos aprovados (v4). Projeto de cliente só aparece se estiver no portfólio, do jeito que está lá; a Fornari aparece como proposta. Sem preço nem prazo. Quem quer site ou sistema é chamado para o WhatsApp do portfólio, **(45) 98805-7280** (fatos v5). O (41) segue sendo o do Várzea.
