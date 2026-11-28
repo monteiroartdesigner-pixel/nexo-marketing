@@ -58,6 +58,21 @@ Stories** para a fila do Pedir peça.
    Num Stories, cada tela é uma peça, e a figurinha vem escrita para você pôr no app.
 4. **Nada vai ao ar sem o seu OK.** O que você aprova entra na fila e sai no horário marcado.
 
+## 5b. Plano de crescimento (fase 1, desde 28/11/2026)
+
+Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode virar cliente.
+
+| O quê | Como fica |
+|---|---|
+| **Reel** | 1 por dia, como **roteiro** (3 ganchos com nota, cenas com tempo e o que aparece na tela), às 12:00. Alterna os 4 tipos: provocação, IA na prática, problema do dia a dia e bastidor. Você grava, ou a fábrica de Reels (fase 2) monta. |
+| **Carrossel** | Terça, quinta e sábado. |
+| **Story** | Todo dia. |
+| **Interagir hoje** | Estúdio › **Interagir hoje**: até 20 perfis do seu público, com o post de agora e um comentário pronto. Você abre, comenta pelo app e marca "Feito". A equipe não comenta por você (a Meta proíbe automação nisso). |
+| **Seguidores por post** | As métricas passam a guardar quantos seguidores cada post trouxe (quando a Meta dá o número). O relatório do dia mostra o post que mais trouxe, e a estratégia de sábado lista os assuntos que funcionam para multiplicar. |
+
+Próximas fases: **2** (fábrica de Reels: roteiro aprovado vira vídeo com tela, narração grátis e texto animado) e
+**3** (os 3 posts fixados novos, o destaque SOBRE e o carrossel com isca em PDF com "comenta PROSPECT").
+
 ## 6. O que ainda depende de você
 
 1. **Registro CNAME na Hostinger** (item 1).

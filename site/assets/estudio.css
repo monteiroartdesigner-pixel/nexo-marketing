@@ -67,3 +67,11 @@
   .es-check{grid-template-columns:96px minmax(40px,1fr) 30px}
 }
 @media (prefers-reduced-motion:reduce){.es-abas button{transition:none}}
+
+/* interagir hoje (plano de crescimento, 28/11/2026) */
+.es-int{display:flex;flex-direction:column;gap:8px;transition:opacity .16s}
+.es-int.feito{opacity:.55}
+.es-coment{margin:0;padding:10px 12px;border-radius:12px;background:var(--dark);border:1px solid var(--fina);line-height:1.45;overflow-wrap:anywhere}
+.es-feito{display:flex;align-items:center;gap:6px;font-size:13px;white-space:nowrap;cursor:pointer}
+.es-feito input{width:18px;height:18px;accent-color:var(--ok)}
+@media (prefers-reduced-motion:reduce){.es-int{transition:none}}

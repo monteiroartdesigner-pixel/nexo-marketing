@@ -4,13 +4,14 @@
 // Cinco ferramentas rodam aqui mesmo, na hora e sem custo (assets/estudio-ferramentas.js):
 // nota do gancho, as 26 fórmulas, revisão de legenda, limpeza do jeito de IA e tempo do roteiro.
 // "Pedir à equipe" manda o pedido para a mesma fila do Pedir peça (nexo_pedir_ideias); a equipe
-// escreve na próxima rodada e a peça chega em Aprovar. Nada vai ao ar sem o seu OK.
+// escreve na entrega da manhã (só uma por dia) e a peça chega em Aprovar. Nada vai ao ar sem o seu OK.
 // Usa st, rpc, esc, aviso, msgErro, quando, podeEditar, abrirAba e mkMarcaSelect do painel.
 // ============================================================================
 
 const EST_ABAS = [
   ["gancho", "Nota do gancho"], ["formulas", "26 fórmulas"], ["legenda", "Legenda"],
   ["limpar", "Tirar o jeito de IA"], ["tempo", "Tempo do roteiro"], ["pedir", "Pedir à equipe"],
+  ["interagir", "Interagir hoje"],
 ];
 const EST_PEDIDOS = {
   reel: { nome: "Roteiro de Reels", prefixo: "[Estúdio · Roteiro de Reels: 3 ganchos de fórmulas diferentes com nota, roteiro falado, texto na tela e tempos]",
@@ -37,7 +38,39 @@ function estudio(el) {
     <p class="muted peq es-credito">Ferramentas adaptadas do <a href="https://github.com/Jakeschincariol/instagram-agent-skill" target="_blank" rel="noopener">instagram-agent-skill</a> (Jake Schincariol, <a href="assets/LICENSE-instagram-agent-skill.txt" target="_blank">licença MIT</a>) para o português. As quatro primeiras rodam no seu navegador: nada é enviado.</p>
   </div>`;
   $$("[data-es]", el).forEach(b => b.onclick = () => { est.aba = b.dataset.es; try { localStorage.setItem("nexo.estudio", est.aba); } catch {} estudio(el); });
-  ({ gancho: estGancho, formulas: estFormulas, legenda: estLegendaTela, limpar: estLimparTela, tempo: estTempoTela, pedir: estPedir })[est.aba]($("#esCorpo", el), el);
+  ({ gancho: estGancho, formulas: estFormulas, legenda: estLegendaTela, limpar: estLimparTela, tempo: estTempoTela, pedir: estPedir, interagir: estInteragir })[est.aba]($("#esCorpo", el), el);
+}
+
+// ---------------------------------------------------------------- interagir hoje (plano de crescimento, 28/11/2026)
+// O cérebro entrega até 20 perfis do público com o post de agora e um comentário pronto (seção 3e das instruções);
+// o agente guarda e nexo_interagir devolve a lista mais recente. Quem comenta é o Ricardo, pelo app.
+async function estInteragir(c) {
+  c.innerHTML = `<div class="vazio">Carregando a lista de hoje…</div>`;
+  let r;
+  try { r = await rpc("nexo_interagir", { p_agente: st.agente }) || {}; }
+  catch (e) { c.innerHTML = `<div class="vazio">${esc(msgErro(e))}</div>`; return; }
+  const perfis = Array.isArray(r.perfis) ? r.perfis : [], chave = "nexo.interagir." + (r.periodo || "");
+  let feitos = {}; try { feitos = JSON.parse(localStorage.getItem(chave) || "{}"); } catch {}
+  const linkOk = u => /^https:\/\/(www\.)?instagram\.com\/[^\s"<>]+$/.test(u || "");
+  c.innerHTML = `<section class="card"><div class="linha entre"><h3 style="margin:0">Interagir hoje</h3><span class="pill info" id="esIntConta"></span></div>
+      <p class="muted peq" style="margin:0">Perfis do seu público, cada um com o post de agora e um comentário pronto. Abra o post, ajuste o texto se quiser, comente pelo app e marque como feito. A equipe não comenta por você: comentar por automação é contra as regras da Meta.${r.em ? ` Lista de ${esc(quando(r.em))}.` : ""}</p></section>
+    <div class="es-lista">${perfis.length ? perfis.map((p, i) => `<article class="card es-int${feitos[i] ? " feito" : ""}">
+        <div class="linha entre" style="flex-wrap:nowrap;align-items:flex-start">
+          <div style="min-width:0"><b>@${esc(p.perfil)}</b>${p.publico ? ` <span class="pill muted">${esc(p.publico)}</span>` : ""}${p.por_que ? `<div class="muted peq">${esc(p.por_que)}</div>` : ""}</div>
+          <label class="es-feito"><input type="checkbox" data-feito="${i}" ${feitos[i] ? "checked" : ""}> Feito</label></div>
+        <p class="es-coment">${esc(p.comentario || "")}</p>
+        <div class="linha">${linkOk(p.link) ? `<a class="btn peq" href="${esc(p.link)}" target="_blank" rel="noopener noreferrer">Abrir o post</a>` : ""}<button type="button" class="btn peq" data-copiar="${i}">Copiar comentário</button></div>
+      </article>`).join("") : `<div class="vazio">A lista sai na próxima rodada da manhã da equipe.</div>`}</div>`;
+  const conta = () => { const n = Object.values(feitos).filter(Boolean).length; const e = $("#esIntConta", c); if (e) e.textContent = perfis.length ? `${n} de ${perfis.length} feitos` : "Sem lista ainda"; };
+  conta();
+  $$("[data-feito]", c).forEach(b => b.onchange = () => {
+    feitos[b.dataset.feito] = b.checked; b.closest(".es-int").classList.toggle("feito", b.checked);
+    try { localStorage.setItem(chave, JSON.stringify(feitos)); } catch {} conta();
+  });
+  $$("[data-copiar]", c).forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(perfis[Number(b.dataset.copiar)].comentario || ""); aviso("Comentário copiado."); }
+    catch { aviso("Não deu para copiar. Selecione o texto e copie.", true); }
+  });
 }
 
 // ---------------------------------------------------------------- nota do gancho
@@ -162,7 +195,7 @@ async function estPedir(c) {
       <div class="es-tipos" role="group" aria-label="O que a equipe vai escrever">${Object.entries(EST_PEDIDOS).map(([k, v]) => `<button type="button" data-tipo="${k}" aria-pressed="${est.tipo === k}" ${pode ? "" : "disabled"}><b>${esc(v.nome)}</b><span>${esc(v.texto)}</span></button>`).join("")}</div>
       <label class="campo">Sobre o quê?<textarea id="esTema" maxlength="${max}" rows="3" placeholder="Ex.: por que o dono de arena perde horário vago · bastidor do NEXO Prospect achando cliente" ${pode ? "" : "disabled"}></textarea></label>
       <div class="linha entre">${typeof mkMarcaSelect === "function" ? mkMarcaSelect(pode) : ""}<button class="btn prim" id="esEnviar" ${pode ? "" : "disabled"}>Pedir ${esc(p.nome.toLowerCase())}</button></div>
-      <p class="muted peq" style="margin:0">Vai para a fila do <b>Pedir peça</b>. A equipe escreve na próxima rodada, usa a voz da marca e as fórmulas, e o resultado chega em <b>Aprovar</b>. Nada vai ao ar sem o seu OK.</p>
+      <p class="muted peq" style="margin:0">Vai para a fila do <b>Pedir peça</b>. A equipe escreve com a voz da marca e as fórmulas, e o resultado chega em <b>Aprovar</b> ${typeof idProximaEntrega === "function" ? idProximaEntrega() : "na manhã seguinte"}. Nada vai ao ar sem o seu OK.</p>
     </section><section class="stack-id" id="esFila"><div class="vazio">Carregando os pedidos do Estúdio…</div></section>`;
   $$("[data-tipo]", c).forEach(b => b.onclick = () => { est.tipo = b.dataset.tipo; estPedir(c); });
   const btn = $("#esEnviar", c);
