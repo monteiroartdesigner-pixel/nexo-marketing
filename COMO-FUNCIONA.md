@@ -70,7 +70,7 @@ Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode
 | **Interagir hoje** | Estúdio › **Interagir hoje**: até 20 perfis do seu público, com o post de agora e um comentário pronto. Você abre, comenta pelo app e marca "Feito". A equipe não comenta por você (a Meta proíbe automação nisso). |
 | **Seguidores por post** | As métricas passam a guardar quantos seguidores cada post trouxe (quando a Meta dá o número). O relatório do dia mostra o post que mais trouxe, e a estratégia de sábado lista os assuntos que funcionam para multiplicar. |
 
-Próxima fase: **3** (os 3 posts fixados novos, o destaque SOBRE e o carrossel com isca em PDF com "comenta PROSPECT").
+A fase 3 (perfil e iscas) está na seção 5d.
 
 ## 5c. Fábrica de Reels (fase 2, desde 28/11/2026)
 
@@ -86,6 +86,18 @@ O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de gr
 
 Só entram os Reels do @nexo.rm e do Prospect. Se a montagem falhar, as artes e o resto da rodada seguem, e ela tenta
 de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
+
+## 5d. Perfil e iscas (fase 3, desde 28/11/2026)
+
+| Parte | Como está |
+|---|---|
+| **3 posts para fixar** | Pedidos à equipe: "Quem sou e o que estou construindo" (carrossel), "O que a NEXO faz" (carrossel) e "A demonstração" (Reel do NEXO Prospect com a tela real, que a fábrica monta). A pauta começa com **FIXAR**. Chegam em Aprovar. Depois de publicados, eu fixo os 3 no topo pelo celular espelhado, no lugar dos fixados de hoje. |
+| **Destaque SOBRE** | As telas pedidas chegam em Aprovar e saem juntas às 23:00. Logo depois eu monto o destaque SOBRE pelo celular e deixo ele em primeiro. Em 24 horas elas saem dos Stories e ficam só no destaque. |
+| **Guia em PDF (a isca)** | "7 tarefas da sua empresa que já dá para tirar da mão", 4 páginas, só com fatos aprovados. Fica num link público. A fonte é `materiais/guia-7-tarefas.html` no repositório do agente. |
+| **Carrossel isca** | Pedido à equipe para sábado às 12:00: uma tela por tarefa, e a última diz "Comenta PROSPECT que eu te mando o guia completo em PDF no direct". |
+| **Campanha "comenta PROSPECT"** | Os textos do direct agora levam o guia e o link do NEXO Prospect. **Continua desligada:** só liga com o seu OK nos textos. |
+
+**Limite da Meta:** ainda não dá para mandar o guia "só para quem segue". Para conferir quem segue, a Meta exige o Acesso Avançado de mensagens, que o app não tem. Por isso o carrossel não promete isso, e quem comentar recebe o guia direto.
 
 ## 6. O que ainda depende de você
 
