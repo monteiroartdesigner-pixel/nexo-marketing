@@ -16,8 +16,8 @@ const EST_ABAS = [
 const EST_PEDIDOS = {
   reel: { nome: "Roteiro de Reels", prefixo: "[Estúdio · Roteiro de Reels: 3 ganchos de fórmulas diferentes com nota, roteiro falado, texto na tela e tempos]",
     texto: "Três ganchos de fórmulas diferentes, já com nota, o roteiro falado, o texto de cada tela e o tempo de cada trecho." },
-  carrossel: { nome: "Carrossel", prefixo: "[Estúdio · Carrossel: capa que faz arrastar, 5 a 7 slides com uma ideia cada, último com a chamada]",
-    texto: "Capa que faz arrastar, de 5 a 7 slides com uma ideia cada e a chamada no último." },
+  carrossel: { nome: "Carrossel", prefixo: "[Estúdio · Carrossel: capa que faz arrastar, 3 a 5 slides com pouco texto, último com a chamada]",
+    texto: "Capa que faz arrastar, de 3 a 5 slides com pouco texto e a chamada no último." },
   story: { nome: "Sequência de Stories", prefixo: "[Estúdio · Sequência de Stories: 3 a 5 telas, a figurinha certa em cada uma e a conversa no direct]",
     texto: "De 3 a 5 telas para o dia, cada uma com a figurinha indicada (você põe no app) e a conversa que começa no direct." },
 };
