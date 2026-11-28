@@ -97,6 +97,8 @@ de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
 | **Carrossel isca** | Pedido à equipe para sábado às 12:00: uma tela por tarefa, e a última diz "Comenta PROSPECT que eu te mando o guia completo em PDF no direct". |
 | **Campanha "comenta PROSPECT"** | **Ligada em 28/11/2026**, com o seu OK. Quem comenta PROSPECT recebe no direct o guia e o link do NEXO Prospect. |
 
+**Vitrine dos serviços (28/11/2026):** além do Prospect, o @nexo.rm passa a mostrar o que você faz sob medida: sites e lojas (inclusive o site cinematográfico, com abertura em vídeo que acompanha a rolagem), sistemas de orçamento e vendas, painéis, apps, automação e IA. Tudo sai do seu portfólio (nexoprospect.com/portfolio), que virou o bloco `nexo_servicos` dos fatos aprovados (v4). Projeto de cliente só aparece se estiver no portfólio, do jeito que está lá; a Fornari aparece como proposta. Sem preço nem prazo.
+
 **Limite da Meta:** ainda não dá para mandar o guia "só para quem segue". Para conferir quem segue, a Meta exige o Acesso Avançado de mensagens, que o app não tem. Por isso o carrossel não promete isso, e quem comentar recebe o guia direto.
 
 ## 6. O que ainda depende de você
