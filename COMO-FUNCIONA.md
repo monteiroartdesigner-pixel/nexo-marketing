@@ -87,7 +87,7 @@ O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de gr
 Só entram os Reels do @nexo.rm e do Prospect. Se a montagem falhar, as artes e o resto da rodada seguem, e ela tenta
 de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
 
-## 5e. Pouco texto (28/11/2026)
+## Regra do pouco texto (28/11/2026)
 
 Você pediu: ninguém lê muita escrita. Agora toda peça segue: carrossel de 3 a 5 slides, legenda de até 3 frases, story de até 10 palavras, Reel de até 30 segundos e material para baixar com 1 página. Vale para o cérebro e para o Estúdio.
 
