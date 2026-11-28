@@ -84,6 +84,8 @@ O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de gr
 5. **Você escolhe:** aprova e ele sai no horário pela API (sem música), ou baixa o vídeo e posta pelo app do
    Instagram para pôr uma música em alta (o que costuma dar mais alcance).
 
+**Desde 28/11, com mais movimento:** o visual editorial das artes, o texto e a tela entrando deslizando, batida de zoom em cada corte, legenda que acende em dourado a palavra falada, um swish curto nos cortes e uma barra dourada de andamento no topo.
+
 Só entram os Reels do @nexo.rm e do Prospect. Se a montagem falhar, as artes e o resto da rodada seguem, e ela tenta
 de novo na rodada seguinte. Recusar com o motivo continua ensinando a equipe.
 
