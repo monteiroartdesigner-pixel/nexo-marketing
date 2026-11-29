@@ -546,7 +546,9 @@ function semArte(c) {
   else if (c.formato === "reel") { t = "Reel é vídeo"; d = "Você grava seguindo o roteiro. Quer arte? Peça ajuste com \"fazer a arte\" e ele vira carrossel."; }
   else if (probs.length) { t = "Arte travada"; d = `O texto cita ${probs.slice(0, 3).map(p => `"${esc(p.trecho)}"`).join(", ")}, que não está nos fatos aprovados. Clique em Pedir ajuste e a equipe reescreve.`; }
   else { t = "Arte a caminho"; d = "Sai na próxima atualização da equipe."; }
-  const cenas = c.formato === "reel" && !ajuste ? (c.arte?.cenas || []).slice(0, 12) : [];
+  // Roteiro novo (29/11/2026): arte.reel.cenas, com o tipo de cena no lugar do "imagem".
+  const cenasReel = (c.arte?.reel?.cenas || []).map(s => ({ fala: s.fala, imagem: [s.tipo, s.variante].filter(Boolean).join(" · ") }));
+  const cenas = c.formato === "reel" && !ajuste ? (cenasReel.length ? cenasReel : (c.arte?.cenas || [])).slice(0, 12) : [];
   // Reels do Estúdio (seção 3c do cérebro): as três opções de gancho, com fórmula e nota.
   const ganchos = c.formato === "reel" && !ajuste && Array.isArray(c.arte?.ganchos) ? c.arte.ganchos.slice(0, 3) : [];
   return `<div class="sem-arte"><b>${t}</b><span>${ajuste || c.formato === "reel" ? esc(d) : d}</span>${ganchos.length ? `<details><summary>Ver ${ganchos.length > 1 ? `os ${ganchos.length} ganchos` : "o gancho"}</summary><ol>${ganchos.map(g => `<li><span class="mono">${esc(String(g.nota ?? ""))}</span> ${esc(g.falado || "")}${g.tela ? `<i>Tela: ${esc(g.tela)}</i>` : ""}${g.formula ? `<i>${esc(g.formula)}</i>` : ""}</li>`).join("")}</ol></details>` : ""}${cenas.length ? `<details><summary>Ver roteiro (${pl(cenas.length, "cena", "cenas")})</summary><ol>${cenas.map(s => `<li><span class="mono">${esc(s.tempo || "")}</span> ${esc(s.fala || "")}${s.imagem ? `<i>${esc(s.imagem)}</i>` : ""}</li>`).join("")}</ol></details>` : ""}</div>`;

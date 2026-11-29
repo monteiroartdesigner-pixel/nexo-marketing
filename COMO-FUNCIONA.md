@@ -72,6 +72,16 @@ Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode
 
 A fase 3 (perfil e iscas) está na seção 5d.
 
+## 5c'. Reels e artes no estilo do Reel das férias (29/11/2026)
+
+Você aprovou o Reel "O Ricardo saiu de férias" (história, fonte, animação, voz) e pediu que fosse a ideia, não uma cópia.
+- **Reels:** o cérebro escreve o roteiro em cenas (gancho, caos, virada, radar, tela, ação, lista, antes e depois,
+  final) e a fábrica monta no HyperFrames, com a voz Puck (cerca de US$ 0,02 por Reel), a trilha e os efeitos do Reel
+  das férias. Cada Reel sorteia o jeito das cenas e as entradas, então eles não saem iguais.
+- **Carrossel e Story:** letra Unbounded, pessoa recortada com borda de figurinha, azul com pontinhos e dourado, e a
+  chamada numa pílula.
+- A seção abaixo (5c) conta a primeira versão da fábrica, que foi trocada por esta.
+
 ## 5c. Fábrica de Reels (fase 2, desde 28/11/2026)
 
 O roteiro de Reel que o cérebro escreve vira **vídeo pronto**, sozinho e de graça, na mesma rodada que faz as artes.
