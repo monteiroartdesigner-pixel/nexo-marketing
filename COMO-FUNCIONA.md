@@ -72,6 +72,16 @@ Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode
 
 A fase 3 (perfil e iscas) está na seção 5d.
 
+## 5c''. Estrategista de crescimento (prompt mestre, 30/11/2026)
+
+O cérebro passou a seguir o seu prompt mestre como regra fixa (seção 1c das instruções dele):
+- **Pilares com peso:** descoberta 30%, educativo 25%, autoridade 20%, comercial 15% e humanizado 10%.
+- **Sem depender de você aparecer:** Reels narrados em motion design, telas do sistema e carrosséis.
+- **Ritmo:** 5 Reels por semana (segunda a sexta), 2 carrosséis (terça e quinta) e Story todo dia.
+- **Prioridade em cada peça:** 🔴 urgente, 🟠 alto potencial, 🔵 autoridade, 🟢 comercial ou ⚪ experimento.
+- **Sábado:** a estratégia da semana traz as tendências e as oportunidades que o cérebro viu sozinho.
+- **Carrossel:** continua com 3 a 5 slides, pela regra do pouco texto.
+
 ## 5c'. Reels e artes no estilo do Reel das férias (29/11/2026)
 
 Você aprovou o Reel "O Ricardo saiu de férias" (história, fonte, animação, voz) e pediu que fosse a ideia, não uma cópia.
