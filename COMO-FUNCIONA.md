@@ -64,7 +64,7 @@ Meta: 1.000 seguidores no primeiro mês, rumo aos 100 mil, com público que pode
 
 | O quê | Como fica |
 |---|---|
-| **Reel** | 1 por dia, como **roteiro** (3 ganchos com nota, cenas com tempo e o que aparece na tela), às 12:00. Alterna os 4 tipos: provocação, IA na prática, problema do dia a dia e bastidor. Você grava, ou a fábrica de Reels (fase 2) monta. |
+| **Reel** | 1 por dia, como **roteiro** (3 ganchos com nota, cenas com tempo e o que aparece na tela), às 18:00 (antes 12:00; mudou em 03/12/2026 porque os seguidores estão mais ativos das 18h às 21h). Alterna os 4 tipos: provocação, IA na prática, problema do dia a dia e bastidor. Você grava, ou a fábrica de Reels (fase 2) monta. |
 | **Carrossel** | Terça, quinta e sábado. |
 | **Story** | Todo dia. |
 | **Interagir hoje** | Estúdio › **Interagir hoje**: até 20 perfis do seu público, com o post de agora e um comentário pronto. Você abre, comenta pelo app e marca "Feito". A equipe não comenta por você (a Meta proíbe automação nisso). |
